@@ -6,8 +6,8 @@ public class Main {
     public static void main(String[] args) {
         System.out.println("Hello, World!");
 
-        SBClass sbBuilder = new SBClass();
-        HistoryManager history = new HistoryManager(sbBuilder, 10);
+//        UndoableSBTest sbBuilder = new UndoableSBTest();
+//        HistoryManager history = new HistoryManager(sbBuilder, 10);
 
         /*
         history.backup();
@@ -37,6 +37,7 @@ public class Main {
         System.out.println("undo4: " + history.undo()); // false
          */
 
+        /*
         System.out.println("""
         === StringBuilder w/ undo() ===
         Введите 'help' для списка команд""");
@@ -126,5 +127,6 @@ public class Main {
                   size        - показать размер истории
                   help        - это меню
                   exit        - выход""");
+         */
     }
 }
