@@ -9,10 +9,10 @@ public class UndoableSB {
     private final int maxHistorySize;
 
     public UndoableSB() {
-        this(10);
+        this(5);
     }
-
     public UndoableSB(int maxHistorySize) {
+        if (maxHistorySize < 1) throw new IllegalArgumentException("maxHistorySize >= 1");
         this.maxHistorySize = maxHistorySize;
     }
 
