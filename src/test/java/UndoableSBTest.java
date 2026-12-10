@@ -81,11 +81,11 @@ public class UndoableSBTest {
         undoableSB.append("1");
         undoableSB.append("2");
 
-        undoableSB.undo();
-        undoableSB.undo();
-        undoableSB.undo();
-        undoableSB.undo();
+        assertTrue(undoableSB.undo());
+        assertTrue(undoableSB.undo());
+        assertFalse(undoableSB.undo());
+        assertFalse(undoableSB.undo());
 
-        assertFalse(false, undoableSB.toString());
+        assertEquals("", undoableSB.toString());
     }
 }
