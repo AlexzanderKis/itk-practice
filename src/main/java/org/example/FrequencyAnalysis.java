@@ -5,9 +5,9 @@ import java.util.Map;
 
 public class FrequencyAnalysis {
 
-    String[] someStrings = {"String", "Map", "Serial",
-            "Iterator", "Iterator",
-            "Builder", "Builder", "Builder"};
+//    String[] someStrings = {"String", "Map", "Serial",
+//            "Iterator", "Iterator",
+//            "Builder", "Builder", "Builder"};
 
     // ключи - элементы
     // значения - сколько раз встретился этот элемент в массиве
@@ -31,8 +31,8 @@ public class FrequencyAnalysis {
         return map;
     }
 
-    @Override
-    public String toString() {
-        return arrayToMap(someStrings).toString();
-    }
+//    @Override
+//    public String toString() {
+//        return arrayToMap(someStrings).toString();
+//    }
 }
